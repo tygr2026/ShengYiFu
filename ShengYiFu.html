@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聖醫府 | 推拿整脊 · 玄門法科 · 身心調理</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        /* 標題使用襯線體，更具傳統權威感；內文維持無襯線體，易讀 */
+        h1, h2, h3, .serif-font { font-family: 'Noto Serif TC', serif; }
+        body { font-family: 'Noto Sans TC', sans-serif; scroll-behavior: smooth; }
+        
+        /* 改為琥珀金與深紅漸層，象徵佛道光輝與生命力 */
+        .hero-gradient { background: linear-gradient(135deg, #451a03 0%, #78350f 60%, #b45309 100%); }
+        .service-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        
+        /* 雲紋/卷軸般的裝飾背景 */
+        .pattern-grid {
+            background-image: radial-gradient(#d97706 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        
+        /* 增加一點禪意的背景色 */
+        .bg-zen { background-color: #fafaf9; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-md border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <!-- Logo 改為陰陽或醫療相關 -->
+                    <div class="w-10 h-10 bg-amber-700 rounded-full flex items-center justify-center text-white">
+                        <i class="fa-solid fa-yin-yang text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-amber-900 tracking-widest serif-font">聖醫府</span>
+                </div>
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#home" class="hover:text-amber-700 font-medium transition">首頁</a>
+                    <a href="#bones" class="hover:text-amber-700 font-medium transition">推拿整脊</a>
+                    <a href="#religion" class="hover:text-amber-700 font-medium transition">宗教法科</a>
+                    <a href="#mind" class="hover:text-amber-700 font-medium transition">身心調理</a>
+                    <a href="#plans" class="hover:text-amber-700 font-medium transition">服務方案</a>
+                    <a href="#contact" class="bg-amber-800 text-white px-6 py-2 rounded-full hover:bg-amber-900 transition text-sm shadow-lg shadow-amber-200 tracking-wide">預約諮詢</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄區塊 -->
+    <section id="home" class="hero-gradient pt-32 pb-20 md:pt-48 md:pb-32 text-white relative overflow-hidden">
+        <!-- 裝飾背景圖案 -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <i class="fa-solid fa-hand-holding-medical absolute top-20 left-20 text-9xl"></i>
+            <i class="fa-solid fa-cloud absolute bottom-10 right-10 text-9xl"></i>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg tracking-widest">醫道同源，濟世安民</h1>
+            <p class="text-xl md:text-2xl text-amber-100 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
+                結合傳統整復推拿與玄門宗教科儀。<br>
+                從身體的結構平衡，到心靈的安頓淨化，聖醫府為您找回生命的本源。
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="#bones" class="bg-amber-100 text-amber-900 px-8 py-4 rounded-lg font-bold shadow-xl hover:bg-white transition flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-bone"></i> 推拿整復
+                </a>
+                <a href="#religion" class="bg-red-800 text-white px-8 py-4 rounded-lg font-bold shadow-xl hover:bg-red-700 transition flex items-center justify-center gap-3 border border-red-600">
+                    <i class="fa-solid fa-scroll"></i> 法師科儀
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 業務大項一：推拿整脊 -->
+    <section id="bones" class="py-20 bg-zen">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-900 mb-4">傳統整復 · 推拿整脊</h2>
+                <div class="h-1 w-24 bg-amber-700 mx-auto"></div>
+                <p class="mt-4 text-stone-600">正骨柔筋，通經活絡，重塑身體結構的平衡</p>
+            </div>
+
+            <!-- 修改：移除視覺方框，改為單欄置中排列 -->
+            <div class="max-w-4xl mx-auto space-y-8">
+                <div class="flex items-start gap-5 p-6 bg-white rounded-lg shadow-sm">
+                    <div class="bg-amber-100 p-4 rounded-full flex-shrink-0"><i class="fa-solid fa-person-walking text-amber-800 text-2xl"></i></div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2 text-stone-900">脊椎調理與體態平衡</h3>
+                        <p class="text-stone-600">針對長短腳、骨盆歪斜、脊椎側彎進行結構評估與調整，恢復人體自然力學曲線。</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-5 p-6 bg-white rounded-lg shadow-sm">
+                    <div class="bg-stone-200 p-4 rounded-full flex-shrink-0"><i class="fa-solid fa-hand-point-up text-stone-700 text-2xl"></i></div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2 text-stone-900">深層經絡推拿</h3>
+                        <p class="text-stone-600">結合穴位指壓與經絡疏通，緩解肩頸僵硬、腰痠背痛，促進氣血循環，排除體內濕氣。</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-5 p-6 bg-white rounded-lg shadow-sm">
+                    <div class="bg-red-100 p-4 rounded-full flex-shrink-0"><i class="fa-solid fa-dumbbell text-red-800 text-2xl"></i></div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2 text-stone-900">運動傷害與復健調理</h3>
+                        <p class="text-stone-600">針對扭傷、拉傷後的軟組織修復，提供專業的包紮固定與復健建議，加速身體機能恢復。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 業務大項二：宗教法師 -->
+    <section id="religion" class="py-20 bg-stone-100 relative">
+        <!-- 浮水印背景 -->
+        <i class="fa-solid fa-dharmachakra absolute right-10 top-20 text-[20rem] text-stone-200 opacity-20 pointer-events-none"></i>
+        
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-900 mb-4">玄門法科 · 宗教儀軌</h2>
+                <div class="h-1 w-24 bg-red-700 mx-auto"></div>
+                <p class="mt-4 text-stone-600">秉持正信道法，為信眾解惑祈福，安頓身心</p>
+            </div>
+
+            <!-- 修改：移除視覺方框，調整為 3 欄排列 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md service-card border-l-4 border-amber-600">
+                    <h3 class="text-xl font-bold text-amber-900 mb-2 flex items-center"><i class="fa-solid fa-fire mr-3 text-amber-600"></i>收驚祭改與淨化</h3>
+                    <p class="text-stone-600">針對心神不寧、孩童夜啼或運勢低迷者，施以傳統收驚科儀，淨化磁場，安定元神。</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md service-card border-l-4 border-red-700">
+                    <h3 class="text-xl font-bold text-red-900 mb-2 flex items-center"><i class="fa-solid fa-scroll mr-3 text-red-700"></i>安燈祈福與消災</h3>
+                    <p class="text-stone-600">提供光明燈、太歲燈、文昌燈服務，並定期舉辦消災祈福法會，為信眾祈求平安順遂。</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md service-card border-l-4 border-stone-600">
+                    <h3 class="text-xl font-bold text-stone-800 mb-2 flex items-center"><i class="fa-solid fa-compass mr-3 text-stone-600"></i>陽宅風水與淨宅</h3>
+                    <p class="text-stone-600">法師親臨勘輿，針對居家或辦公環境進行風水佈局建議與淨宅灑淨儀式，聚氣納財。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 業務大項三：身心與法事 -->
+    <section id="mind" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-900 mb-4">聖醫府 · 綜合服務</h2>
+                <div class="h-1 w-24 bg-stone-500 mx-auto"></div>
+                <p class="mt-4 text-stone-600">全方位的生命關懷</p>
+            </div>
+
+            <!-- 修改：移除芳療刮痧，改為 2 欄排列 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center max-w-4xl mx-auto">
+                <!-- 服務 1 -->
+                <div class="p-8 rounded-xl border border-stone-200 hover:shadow-xl transition group">
+                    <div class="w-20 h-20 bg-amber-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-amber-100 transition">
+                        <i class="fa-solid fa-comments text-3xl text-amber-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-stone-800">命理諮詢</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed">
+                        結合八字與面相，分析個人運勢起伏，提供事業、感情、健康之指引，助您趨吉避凶。
+                    </p>
+                </div>
+                
+                <!-- 服務 2 -->
+                <div class="p-8 rounded-xl border border-stone-200 hover:shadow-xl transition group">
+                    <div class="w-20 h-20 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-red-100 transition">
+                        <i class="fa-solid fa-star-of-life text-3xl text-red-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-stone-800">無痛整復</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed">
+                        針對怕痛的長者或兒童，採用美式整脊槍或輕柔手法，安全無負擔地調整骨骼位置。
+                    </p>
+                </div>
+                <!-- 已移除芳療刮痧 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 方案區塊 -->
+    <section id="plans" class="py-20 bg-amber-50/50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-900 mb-4">長期調理與祈福方案</h2>
+                <div class="h-1 w-24 bg-amber-600 mx-auto"></div>
+                <p class="mt-4 text-stone-600">健康與運勢的長期守護者</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 方案卡片 1 -->
+                <div class="bg-white p-8 rounded-sm shadow-lg hover:shadow-xl transition relative overflow-hidden group border-t-4 border-stone-400">
+                    <div class="text-stone-600 mb-4"><i class="fa-solid fa-user-doctor text-4xl"></i></div>
+                    <h3 class="text-2xl font-bold mb-4 serif-font">定期整復保養</h3>
+                    <ul class="text-stone-600 space-y-3 mb-8 text-sm">
+                        <li><i class="fa-solid fa-check text-amber-600 mr-2"></i>每月兩次全身調理</li>
+                        <li><i class="fa-solid fa-check text-amber-600 mr-2"></i>體態追蹤紀錄</li>
+                        <li><i class="fa-solid fa-check text-amber-600 mr-2"></i>贈送草本敷貼</li>
+                    </ul>
+                </div>
+
+                <!-- 方案卡片 2 -->
+                <div class="bg-white p-8 rounded-sm shadow-xl hover:shadow-2xl transition relative overflow-hidden group border-t-4 border-red-700 transform md:-translate-y-4">
+                    <div class="absolute top-0 right-0 bg-red-100 w-24 h-24 rounded-bl-full -mr-4 -mt-4 opacity-50 group-hover:scale-110 transition"></div>
+                    <div class="text-red-700 mb-4"><i class="fa-solid fa-crown text-4xl"></i></div>
+                    <h3 class="text-2xl font-bold mb-4 serif-font text-red-900">聖醫府 · 尊榮會員</h3>
+                    <ul class="text-stone-600 space-y-3 mb-8 text-sm">
+                        <li><i class="fa-solid fa-check text-red-600 mr-2"></i>整復與法事全項目優惠</li>
+                        <li><i class="fa-solid fa-check text-red-600 mr-2"></i>包含年度安太歲/光明燈</li>
+                        <li><i class="fa-solid fa-check text-red-600 mr-2"></i>急件優先預約權</li>
+                    </ul>
+                    <!-- 修改：已移除加入會員按鈕 -->
+                </div>
+
+                <!-- 方案卡片 3 -->
+                <div class="bg-white p-8 rounded-sm shadow-lg hover:shadow-xl transition relative overflow-hidden group border-t-4 border-amber-500">
+                    <div class="text-amber-600 mb-4"><i class="fa-solid fa-hands-praying text-4xl"></i></div>
+                    <h3 class="text-2xl font-bold mb-4 serif-font">企業/團體祈福</h3>
+                    <ul class="text-stone-600 space-y-3 mb-8 text-sm">
+                        <li><i class="fa-solid fa-check text-amber-500 mr-2"></i>公司開工動土儀式</li>
+                        <li><i class="fa-solid fa-check text-amber-500 mr-2"></i>辦公室風水佈局</li>
+                        <li><i class="fa-solid fa-check text-amber-500 mr-2"></i>員工肩頸紓壓講座</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯繫區塊 -->
+    <section id="contact" class="py-20 bg-stone-900 text-stone-300">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 serif-font text-amber-500">預約聖醫府</h2>
+                    <p class="mb-8 text-lg font-light leading-relaxed">
+                        無論是身體的病痛，或是心靈的困惑，<br>
+                        聖醫府的大門隨時為您敞開。歡迎填寫表單預約，或直接來電洽詢。
+                    </p>
+                    <ul class="space-y-6">
+                        <li class="flex items-center gap-4 group cursor-pointer hover:text-white transition">
+                            <div class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center group-hover:bg-amber-700 transition"><i class="fa-solid fa-phone"></i></div>
+                            <span>預約專線：09xx-xxx-xxx</span>
+                        </li>
+                        <li class="flex items-center gap-4 group cursor-pointer hover:text-white transition">
+                            <div class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center group-hover:bg-amber-700 transition"><i class="fa-solid fa-location-dot"></i></div>
+                            <span>服務地址：xx市xx區xx路xx號 (附設停車場)</span>
+                        </li>
+                        <li class="flex items-center gap-4 group cursor-pointer hover:text-white transition">
+                            <div class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center group-hover:bg-amber-700 transition"><i class="fa-brands fa-line"></i></div>
+                            <span>LINE 官方帳號：@ShengYiFu</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-stone-50 p-8 rounded-lg text-stone-900 shadow-2xl border-t-8 border-amber-700">
+                    <form onsubmit="event.preventDefault();">
+                        <div class="grid grid-cols-1 gap-5">
+                            <input type="text" placeholder="信眾/貴賓姓名" class="p-4 bg-white rounded border border-stone-300 outline-none focus:ring-2 focus:ring-amber-600 focus:border-transparent">
+                            <input type="tel" placeholder="聯絡電話" class="p-4 bg-white rounded border border-stone-300 outline-none focus:ring-2 focus:ring-amber-600 focus:border-transparent">
+                            
+                            <select class="p-4 bg-white rounded border border-stone-300 outline-none focus:ring-2 focus:ring-amber-600 focus:border-transparent text-stone-600">
+                                <option>預約項目選擇</option>
+                                <option>身體調理 (推拿/整脊)</option>
+                                <option>宗教科儀 (收驚/祭改/祈福)</option>
+                                <option>命理問事</option>
+                                <option>其他諮詢</option>
+                            </select>
+
+                            <textarea placeholder="請簡述您的身體狀況或祈求事項..." rows="4" class="p-4 bg-white rounded border border-stone-300 outline-none focus:ring-2 focus:ring-amber-600 focus:border-transparent"></textarea>
+                            
+                            <!-- 修改：已移除確認送出按鈕 -->
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="py-10 bg-black text-stone-600 text-center border-t border-stone-900">
+        <div class="mb-4">
+            <i class="fa-solid fa-yin-yang text-2xl text-stone-700 hover:text-stone-500 transition cursor-pointer"></i>
+        </div>
+        <p class="text-sm">&copy; 2024 聖醫府 Sheng Yi Fu. 版權所有</p>
+        <p class="text-xs mt-2 opacity-50">道法自然 · 醫者仁心</p>
+    </footer>
+
+</body>
+</html>
